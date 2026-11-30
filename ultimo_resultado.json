@@ -1,5 +1,5 @@
 {
-  "data_consulta": "2026-11-29",
+  "data_consulta": "2026-11-30",
   "roteiro": "ida e volta São Paulo (GRU) ⇄ Roma (FCO)",
   "melhor_preco_total_2_adultos_brl": 8925,
   "status": "COMPRAR",
@@ -12,7 +12,7 @@
   "menor_preco_historico_brl": 8852,
   "novo_recorde": false,
   "combinacoes_consultadas": 42,
-  "combinacoes_com_preco": 40,
+  "combinacoes_com_preco": 41,
   "periodo_ida": "29/03/2027 a 18/04/2027",
   "faixa_alvo_brl": "8000 a 9000"
 }
